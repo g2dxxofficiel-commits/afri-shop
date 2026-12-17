@@ -1,0 +1,11 @@
+[[redirects]]
+  from = "/api/*"
+  to = "https://thorough-radiance-production-3be008c4.up.railway.app/api/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/uploads/*"
+  to = "https://thorough-radiance-production-3be008c4.up.railway.app/uploads/:splat"
+  status = 200
+  force = true
