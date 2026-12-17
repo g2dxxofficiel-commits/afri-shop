@@ -8,7 +8,7 @@
     "server": "node server/index.js",
     "client": "vite --host 0.0.0.0",
     "build": "vite build",
-    "start": "node server/index-new.js"
+    "start": "node index-new.js"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
